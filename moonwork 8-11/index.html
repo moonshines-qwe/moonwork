@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+        <title>Kutte — объявления</title>
+        <meta name="description" content="Kutte — удобная площадка объявлений. Находите и размещайте товары в Караганде.">
+        <link href="css/style.css" rel="stylesheet">    
+    </head>
+    <body>
+        <header class="header">
+            <div class="container header__inner">
+                <a class="logo" href="index.html">Kutte</a>
+                <button aria-controls="nav" aria-expanded="false" aria-label="Открыть меню" class="burger" type="button">
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                </button>
+                <nav class="nav" id="nav">
+                    <ul class="nav__list">
+                        <li><a class="nav__link nav__link--active" href="index.html">Главная</a></li>
+                        <li><a class="nav__link" href="services.html">Каталог</a></li>
+                        <li><a class="nav__link" href="prices.html">Цены и наборы</a></li>
+                        <li><a class="nav__link" href="promo.html">Акции</a></li>
+                        <li><a class="nav__link" href="#about">О нас</a></li>
+                        <li><a class="nav__link" href="#contacts">Контакты</a></li>
+                    </ul>
+                    <a class="nav__call" href="tel:+77000000000">Позвонить</a>
+                </nav>
+            </div>
+        </header>
+        <main>
+            <section class="hero" id="home">
+                <div class="container hero__inner">
+                    <div class="hero__text">
+                        <h1 class="hero__title">Покупай и продавай просто</h1>
+                        <p class="hero__subtitle">Находи нужные вещи или размещай свои объявления на Kutte.</p>
+                        <a class="btn" href="services.html">Смотреть каталог</a>
+                    </div>
+                    <picture class="hero__media">
+                        <source media="(min-width: 768px)" sizes="(min-width: 1024px) 50vw, 100vw" srcset="img/гл.webp 800w, img/гл.webp 1200w">
+                        <img alt="Иллюстрация площадки объявлений Kutte" class="hero__img" fetchpriority="high" height="600" sizes="100vw" src="img/гл.webp" srcset="img/гл.webp 600w" width="600">
+                    </picture>
+                </div>
+            </section>
+            <section class="features" id="features">
+                <div class="container">
+                    <h2 class="section-title">Почему выбирают Kutte</h2>
+                    <div class="features__list">
+                        <article class="feature">
+                            <h3 class="feature__title">Быстро</h3>
+                            <p class="feature__text">Легко найти нужный товар.</p>
+                        </article>
+                        <article class="feature">
+                            <h3 class="feature__title">Удобно</h3>
+                            <p class="feature__text">Объявления собраны в одном месте.</p>
+                        </article>
+                        <article class="feature">
+                            <h3 class="feature__title">Рядом</h3>
+                            <p class="feature__text">Ищи товары в своём городе.</p>
+                        </article>
+                        <article class="feature">
+                            <h3 class="feature__title">Выгодно</h3>
+                            <p class="feature__text">Покупай и продавай по хорошей цене.</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+            <section class="about" id="about">
+                <div class="container about__inner">
+                    <div class="about__text">
+                        <h2 class="section-title">О Kutte</h2>
+                        <p>Kutte — площадка для покупки и продажи вещей. Здесь можно найти электронику, одежду, товары для дома и многое другое.</p>
+                        <p>Наша цель — сделать поиск и продажу вещей простыми и удобными.</p>
+                    </div>
+                    <img alt="Иллюстрация товаров для дома" class="about__img" height="450" loading="lazy" src="img/дом.webp" width="600">
+                </div>
+            </section>
+        </main>
+        <footer class="footer" id="contacts">
+            <div class="container footer__inner">
+                <p>© 2026 Kutte</p>
+                <p><a href="https://2gis.kz/karaganda">Караганда, Казахстан</a></p>
+                <p><a href="tel:+77000000000">+7 (700) 000-00-00</a></p>
+            </div>
+        </footer>
+        <button aria-label="Наверх" class="to-top" type="button">
+            ↑
+        </button>
+        <script src="js/main.js" defer></script>
+    </body>
+</html>
