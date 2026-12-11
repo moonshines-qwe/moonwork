@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+        <title>Каталог — Kutte</title>
+        <meta name="description" content="Каталог объявлений Kutte: электроника, товары для дома, одежда, спорт и отдых.">
+        <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+        <link href="css/style.min.css" rel="stylesheet">
+        <script defer="" src="js/main.js"></script>
+    </head>
+    <body>
+       <header class="header">
+            <div class="container header__inner">
+                <a class="logo" href="index.html"><img src="img/logo.svg" width="180" height="48" alt="Kutte — главная"></a>
+                <button aria-controls="nav" aria-expanded="false" aria-label="Открыть меню" class="burger" type="button">
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                </button>
+                <nav class="nav" id="nav">
+                    <ul class="nav__list">
+                        <li><a class="nav__link" href="index.html">Главная</a></li>
+                        <li><a class="nav__link nav__link--active" href="services.html">Каталог</a></li>
+                        <li><a class="nav__link" href="prices.html">Цены и наборы</a></li>
+                        <li><a class="nav__link" href="promo.html">Акции</a></li>
+                        <li><a class="nav__link" href="contacts.html">Контакты</a></li>
+                        <li><a class="nav__link" href="index.html#about">О нас</a></li>
+                    </ul>
+                    <a class="nav__call" href="tel:+77000000000">Позвонить</a>
+                </nav>
+            </div>
+        </header>
+        <main>
+            <section class="page">
+                <div class="container">
+                    <h1 class="page__title">Каталог объявлений</h1>
+                    <p class="page__intro">Выберите категорию и найдите подходящее предложение.</p>
+                    <nav aria-label="Разделы каталога" class="chips"><a class="chip" href="#section0">Электроника</a><a class="chip" href="#section1">Для дома</a><a class="chip" href="#section2">Одежда</a><a class="chip" href="#section3">Спорт и отдых</a></nav>
+                    <h2 class="menu-section" id="section0">Электроника</h2>
+                    <div class="menu-grid">
+                        <article class="product">
+                            <div class="product__picture"><span class="product__badge">Хит</span><button class="product__photo-button" type="button" data-product-modal aria-label="Подробнее: Смартфон в хорошем состоянии"><img alt="Смартфон в хорошем состоянии" class="product__img" height="450" loading="lazy" src="img/телефон.webp" width="600"></button></div>
+                            <div class="product__body">
+                                <p class="product__category">Электроника</p>
+                                <h3 class="product__title">Смартфон в хорошем состоянии</h3>
+                                <div class="product__footer"><span class="product__price">45 000 ₸</span><a class="btn btn--small" href="tel:+77000000000">Связаться</a></div>
+                            </div>
+                        </article>
+                        <article class="product">
+                            <div class="product__picture"><button class="product__photo-button" type="button" data-product-modal aria-label="Подробнее: Фотоаппарат для путешествий"><img alt="Фотоаппарат для путешествий" class="product__img" height="450" loading="lazy" src="img/фото.webp" width="600"></button></div>
+                            <div class="product__body">
+                                <p class="product__category">Электроника</p>
+                                <h3 class="product__title">Фотоаппарат для путешествий</h3>
+                                <div class="product__footer"><span class="product__price">68 000 ₸</span><a class="btn btn--small" href="tel:+77000000000">Связаться</a></div>
+                            </div>
+                        </article>
+                        <article class="product">
+                            <div class="product__picture"><button class="product__photo-button" type="button" data-product-modal aria-label="Подробнее: Наушники беспроводные"><img alt="Наушники беспроводные" class="product__img" height="450" loading="lazy" src="img/наушники.webp" width="600"></button></div>
+                            <div class="product__body">
+                                <p class="product__category">Электроника</p>
+                                <h3 class="product__title">Наушники беспроводные</h3>
+                                <div class="product__footer"><span class="product__price">12 000 ₸</span><a class="btn btn--small" href="tel:+77000000000">Связаться</a></div>
+                            </div>
+                        </article>
+                    </div>
+                    <h2 class="menu-section" id="section1">Для дома</h2>
+                    <div class="menu-grid">
+                        <article class="product">
+                            <div class="product__picture"><span class="product__badge">Хит</span><button class="product__photo-button" type="button" data-product-modal aria-label="Подробнее: Удобное кресло"><img alt="Удобное кресло" class="product__img" height="450" loading="lazy" src="img/кресло.webp" width="600"></button></div>
+                            <div class="product__body">
+                                <p class="product__category">Для дома</p>
+                                <h3 class="product__title">Удобное кресло</h3>
+                                <div class="product__footer"><span class="product__price">35 000 ₸</span><a class="btn btn--small" href="tel:+77000000000">Связаться</a></div>
+                            </div>
+                        </article>
+                        <article class="product">
+                            <div class="product__picture"><button class="product__photo-button" type="button" data-product-modal aria-label="Подробнее: Настольная лампа"><img alt="Настольная лампа" class="product__img" height="450" loading="lazy" src="img/светильник.webp" width="600"></button></div>
+                            <div class="product__body">
+                                <p class="product__category">Для дома</p>
+                                <h3 class="product__title">Настольная лампа</h3>
+                                <div class="product__footer"><span class="product__price">6 500 ₸</span><a class="btn btn--small" href="tel:+77000000000">Связаться</a></div>
+                            </div>
+                        </article>
+                        <article class="product">
+                            <div class="product__picture"><button class="product__photo-button" type="button" data-product-modal aria-label="Подробнее: Комнатное растение"><img alt="Комнатное растение" class="product__img" height="450" loading="lazy" src="img/растение.webp" width="600"></button></div>
+                            <div class="product__body">
+                                <p class="product__category">Для дома</p>
+                                <h3 class="product__title">Комнатное растение</h3>
+                                <div class="product__footer"><span class="product__price">3 000 ₸</span><a class="btn btn--small" href="tel:+77000000000">Связаться</a></div>
+                            </div>
+                        </article>
+                    </div>
+                    <h2 class="menu-section" id="section2">Одежда</h2>
+                    <div class="menu-grid">
+                        <article class="product">
+                            <div class="product__picture"><button class="product__photo-button" type="button" data-product-modal aria-label="Подробнее: Новая повседневная рубашка"><img alt="Новая повседневная рубашка" class="product__img" height="450" loading="lazy" src="img/рубашка.webp" width="600"></button></div>
+                            <div class="product__body">
+                                <p class="product__category">Одежда</p>
+                                <h3 class="product__title">Новая повседневная рубашка</h3>
+                                <div class="product__footer"><span class="product__price">8 000 ₸</span><a class="btn btn--small" href="tel:+77000000000">Связаться</a></div>
+                            </div>
+                        </article>
+                        <article class="product">
+                            <div class="product__picture"><button class="product__photo-button" type="button" data-product-modal aria-label="Подробнее: Спортивная сумка"><img alt="Спортивная сумка" class="product__img" height="450" loading="lazy" src="img/сумка.webp" width="600"></button></div>
+                            <div class="product__body">
+                                <p class="product__category">Одежда</p>
+                                <h3 class="product__title">Спортивная сумка</h3>
+                                <div class="product__footer"><span class="product__price">7 500 ₸</span><a class="btn btn--small" href="tel:+77000000000">Связаться</a></div>
+                            </div>
+                        </article>
+                        <article class="product">
+                            <div class="product__picture"><button class="product__photo-button" type="button" data-product-modal aria-label="Подробнее: Рюкзак для учёбы"><img alt="Рюкзак для учёбы" class="product__img" height="450" loading="lazy" src="img/рюкзак.webp" width="600"></button></div>
+                            <div class="product__body">
+                                <p class="product__category">Одежда</p>
+                                <h3 class="product__title">Рюкзак для учёбы</h3>
+                                <div class="product__footer"><span class="product__price">10 000 ₸</span><a class="btn btn--small" href="tel:+77000000000">Связаться</a></div>
+                            </div>
+                        </article>
+                    </div>
+                    <h2 class="menu-section" id="section3">Спорт и отдых</h2>
+                    <div class="menu-grid">
+                        <article class="product">
+                            <div class="product__picture"><button class="product__photo-button" type="button" data-product-modal aria-label="Подробнее: Велосипед городской"><img alt="Велосипед городской" class="product__img" height="450" loading="lazy" src="img/велик.webp" width="600"></button></div>
+                            <div class="product__body">
+                                <p class="product__category">Спорт и отдых</p>
+                                <h3 class="product__title">Велосипед городской</h3>
+                                <div class="product__footer"><span class="product__price">52 000 ₸</span><a class="btn btn--small" href="tel:+77000000000">Связаться</a></div>
+                            </div>
+                        </article>
+                        <article class="product">
+                            <div class="product__picture"><button class="product__photo-button" type="button" data-product-modal aria-label="Подробнее: Футбольный мяч"><img alt="Футбольный мяч" class="product__img" height="450" loading="lazy" src="img/мяч.webp" width="600"></button></div>
+                            <div class="product__body">
+                                <p class="product__category">Спорт и отдых</p>
+                                <h3 class="product__title">Футбольный мяч</h3>
+                                <div class="product__footer"><span class="product__price">5 000 ₸</span><a class="btn btn--small" href="tel:+77000000000">Связаться</a></div>
+                            </div>
+                        </article>
+                        <article class="product">
+                            <div class="product__picture"><button class="product__photo-button" type="button" data-product-modal aria-label="Подробнее: Набор инструментов"><img alt="Набор инструментов" class="product__img" height="450" loading="lazy" src="img/инструмент.webp" width="600"></button></div>
+                            <div class="product__body">
+                                <p class="product__category">Спорт и отдых</p>
+                                <h3 class="product__title">Набор инструментов</h3>
+                                <div class="product__footer"><span class="product__price">14 000 ₸</span><a class="btn btn--small" href="tel:+77000000000">Связаться</a></div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+ 
+
+            <dialog class="product-dialog" id="product-dialog" aria-labelledby="product-dialog-title">
+                <div class="product-dialog__content">
+                    <button class="product-dialog__close" type="button" aria-label="Закрыть окно">×</button>
+                    <img class="product-dialog__image" src="" alt="">
+                    <div class="product-dialog__info">
+                        <p class="product-dialog__category"></p>
+                        <h2 class="product-dialog__title" id="product-dialog-title"></h2>
+                        <p class="product-dialog__description"></p>
+                        <p class="product-dialog__price"></p>
+                    </div>
+                </div>
+            </dialog>
+        </main>
+        <footer class="footer" id="contacts">
+            <div class="container footer__grid">
+                <a class="footer__logo" href="index.html"><img src="img/logo.svg" width="160" height="43" alt="Kutte — главная"></a>
+                <div class="footer__contacts">
+                    <p><svg class="icon" aria-hidden="true"><use href="img/sprite.svg#icon-location"></use></svg> <a href="https://2gis.kz/karaganda" target="_blank" rel="noopener">Караганда, Казахстан</a></p>
+                    <p><svg class="icon" aria-hidden="true"><use href="img/sprite.svg#icon-phone"></use></svg> <a href="tel:+77000000000">+7 (700) 000-00-00</a></p>
+                </div>
+                <nav class="footer__nav" aria-label="Навигация в подвале">
+                    <a href="index.html">Главная</a><a href="services.html">Каталог</a><a href="prices.html">Цены</a><a href="promo.html">Акции</a><a href="contacts.html">Контакты</a>
+                </nav>
+                <p class="footer__copy">© 2026 Kutte. Все права защищены.</p>
+            </div>
+        </footer>
+        <button aria-label="Наверх" class="to-top" type="button">
+            ↑
+        </button>
+    </body>
+</html>

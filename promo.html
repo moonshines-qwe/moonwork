@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+        <title>Акции — Kutte</title>
+        <meta name="description" content="Специальные предложения Kutte: скидки на продвижение и размещение объявлений.">
+        <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+        <link href="css/style.min.css" rel="stylesheet">
+        <script src="js/main.js" defer></script>
+    </head>
+    <body class="promo-page">
+        <header class="header">
+            <div class="container header__inner">
+                <a class="logo" href="index.html"><img src="img/logo.svg" width="180" height="48" alt="Kutte — главная"></a>
+                <button aria-controls="nav" aria-expanded="false" aria-label="Открыть меню" class="burger" type="button">
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                </button>
+                <nav class="nav" id="nav">
+                    <ul class="nav__list">
+                        <li><a class="nav__link" href="index.html">Главная</a></li>
+                        <li><a class="nav__link" href="services.html">Каталог</a></li>
+                        <li><a class="nav__link" href="prices.html">Цены и наборы</a></li>
+                        <li><a class="nav__link nav__link--active" href="promo.html">Акции</a></li>
+                        <li><a class="nav__link" href="contacts.html">Контакты</a></li>
+                        <li><a class="nav__link" href="index.html#about">О нас</a></li>
+                    </ul>
+                    <a class="nav__call" href="tel:+77000000000">Позвонить</a>
+                </nav>
+            </div>
+        </header>
+
+        <main class="page promo-page">
+            <div class="container">
+                <header class="promo-intro">
+                    <p class="promo-eyebrow">Выгодные предложения</p>
+                    <h1 class="page__title">Акции Kutte</h1>
+                    <p class="page__intro">Специальные условия для тех, кто размещает объявления и ищет интересные предложения.</p>
+                </header>
+
+                <section class="promo-feature" aria-labelledby="promo-feature-title">
+                    <div class="promo-feature__text">
+                        <span class="promo-label">Для новых пользователей</span>
+                        <h2 id="promo-feature-title">Первое объявление — бесплатно</h2>
+                        <p>Попробуйте разместить товар на Kutte и познакомьтесь с каталогом без оплаты за первое объявление.</p>
+                        <a class="btn" href="services.html">Открыть каталог</a>
+                    </div>
+                    <img src="img/телефон.webp" width="600" height="450" alt="Смартфон из каталога Kutte" loading="lazy">
+                </section>
+
+                <section class="promo-offers" aria-labelledby="promo-offers-title">
+                    <h2 class="menu-section" id="promo-offers-title">Текущие предложения</h2>
+                    <div class="promo-grid">
+                        <article class="promo-card">
+                            <img class="promo-card__image" src="img/кресло.webp" width="600" height="450" alt="Кресло для дома" loading="lazy">
+                            <div class="promo-card__body">
+                                <span class="promo-card__tag promo-card__tag--sale">−20%</span>
+                                <h3>Продвижение объявления</h3>
+                                <p>Скидка на поднятие объявления в каталоге.</p>
+                                <a class="btn btn--small" href="prices.html">Посмотреть тарифы</a>
+                            </div>
+                        </article>
+                        <article class="promo-card">
+                            <img class="promo-card__image" src="img/наушники.webp" width="600" height="450" alt="Беспроводные наушники" loading="lazy">
+                            <div class="promo-card__body">
+                                <span class="promo-card__tag promo-card__tag--bonus">Бонус</span>
+                                <h3>Выделение объявления</h3>
+                                <p>Дополнительный способ обратить внимание на ваше предложение.</p>
+                                <a class="btn btn--small" href="prices.html">Посмотреть тарифы</a>
+                            </div>
+                        </article>
+                        <article class="promo-card">
+                            <img class="promo-card__image" src="img/рюкзак.webp" width="600" height="450" alt="Рюкзак для учёбы" loading="lazy">
+                            <div class="promo-card__body">
+                                <span class="promo-card__tag">Подборка</span>
+                                <h3>Вещи для учёбы</h3>
+                                <p>Рюкзаки, одежда и аксессуары в одном разделе.</p>
+                                <a class="btn btn--small" href="services.html#section2">Перейти в каталог</a>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+
+                <section class="promo-terms" aria-labelledby="promo-terms-title">
+                    <h2 class="menu-section" id="promo-terms-title">Условия предложений</h2>
+                    <details class="promo-rule" open>
+                        <summary>Как воспользоваться предложением?</summary>
+                        <p>Выберите интересующую акцию и перейдите в соответствующий раздел Kutte. Перед оформлением уточните актуальные условия.</p>
+                    </details>
+                    <details class="promo-rule">
+                        <summary>Можно ли объединять скидки?</summary>
+                        <p>Предложения не суммируются, если отдельно не указано обратное.</p>
+                    </details>
+                    <details class="promo-rule">
+                        <summary>Где узнать подробности?</summary>
+                        <p>Свяжитесь с нами по телефону, указанному внизу страницы.</p>
+                    </details>
+                    <p class="promo-note">* Акции на этой странице — демонстрационное содержимое учебного проекта.</p>
+                </section>
+            </div>
+        </main>
+
+        <footer class="footer" id="contacts">
+            <div class="container footer__grid">
+                <a class="footer__logo" href="index.html"><img src="img/logo.svg" width="160" height="43" alt="Kutte — главная"></a>
+                <div class="footer__contacts">
+                    <p><svg class="icon" aria-hidden="true"><use href="img/sprite.svg#icon-location"></use></svg> <a href="https://2gis.kz/karaganda" target="_blank" rel="noopener">Караганда, Казахстан</a></p>
+                    <p><svg class="icon" aria-hidden="true"><use href="img/sprite.svg#icon-phone"></use></svg> <a href="tel:+77000000000">+7 (700) 000-00-00</a></p>
+                </div>
+                <nav class="footer__nav" aria-label="Навигация в подвале">
+                    <a href="index.html">Главная</a><a href="services.html">Каталог</a><a href="prices.html">Цены</a><a href="promo.html">Акции</a><a href="contacts.html">Контакты</a>
+                </nav>
+                <p class="footer__copy">© 2026 Kutte. Все права защищены.</p>
+            </div>
+        </footer>
+        <button aria-label="Наверх" class="to-top" type="button">↑</button>
+    </body>
+</html>
